@@ -9,7 +9,7 @@ class Program
 
         while (opcao != 7)
         {
-            Console.WriteLine("===== BIBLIOTECA MUNDIAL =====");
+            Console.WriteLine("===== BIBLIOTECA ESTADUAL =====");
             Console.WriteLine("1 - Cadastrar livro");
             Console.WriteLine("2 - Emprestar livro");
             Console.WriteLine("3 - Devolver livro");
